@@ -1,0 +1,3 @@
+# 1-DWORD descriptor-table texture UAVs for 63381c3250b287fa (u_reg table_root_slot entry shape)
+0 1 9 tex2d
+1 1 10 tex2d

@@ -1,0 +1,141 @@
+# tequila-sunrise: what is switched on in this build. The game's library reads this file at every start; {home} is this folder.
+# A line is NAME = value. What you set yourself (the launcher's Debug tab) goes before it. # begins a remark.
+# [unless FILE | what] : the lines behind it count as long as FILE is not in this folder. After a crash the next start makes the first of those files that is not
+# there yet, so one part at a time is switched off by itself. Delete the file to have the part back.
+
+# The picture
+LARP_ANISO_ALL = 1
+LARP_STEADY_NEAR_DETAIL = 1
+LARP_FULL_REFLECTIONS = on
+LARP_TREES_ABOVE_RETAIL = 1
+LARP_X_PUDDLES = 1
+LARP_X_PEOPLE_LIGHT = 10
+LARP_PC_RENDER_RAYS_STAY = 1
+# Trees: Tequila 1.0.0 keeps them 3D 1.5 times as far when tree quality is high, and 4 times as far in reflections. That is more than twice the area full of
+# leaves (2 to 2.5 ms a frame on an RTX 5080). Here they reach as far as before; tree quality itself stays as you set it. 1.5 or 2 / 4 bring the far ones back.
+LARP_TREE_REACH = 1
+LARP_RT_TREE_DISTANCE = 0
+# 1.0.0 draws finer models 1.33 times as far at 1440p (twice at 4K), on top of your draw distance. Buildings, cars, people and things keep that: it costs next
+# to nothing. Trees, palms and bushes go by your draw distance alone: their leaves cost 0.5 to 1.1 ms a frame for it. 0 gives them the farther models too.
+LARP_X_LEAVES_BY_DRAW = 1
+# 1.0.0 has room for 1,024 moving things in the ray-traced world, not 384. All of it stays. Plants farther away than this many metres stay in it as well, but the
+# wind does not shape them anew in every frame there: about a pixel of difference. 0: as far as the game itself asks.
+
+# The changed programs for the graphics card
+LARP_PC_RENDER_SWAP = {home}\programs
+LARP_X_FIRST = 1
+LARP_X_FIRST_CUTS = 1
+LARP_X_STAIN = 1
+LARP_X_LIGHTS = 1
+LARP_X_DEPTH_COPY = 1
+LARP_X_ROWS = 1
+LARP_X_GROUPS_MERGED = 1
+LARP_X_TUNE = 1
+LARP_X_TUNE_BOOK = {home}\logs\tune-book.txt
+
+# Less waiting between processor and card
+LARP_SL_ON_DEMAND = 1
+LARP_X_COPIES = 1
+LARP_X_COPIES_FIRST = 1
+LARP_X_COPY_TWIN = 1
+LARP_X_CARD_READS = 1
+LARP_X_RAYS_GO_ON = 1
+LARP_X_GLASS_SKIP = 1
+LARP_X_GLASS_ANSWER = 1
+LARP_X_BARE_WORDS = 1
+LARP_X_DLSS_JOINED = 1
+LARP_X_EARLY_LIGHT = 1
+LARP_X_EARLY_LEAN = 1
+LARP_X_EARLY_NET = 1
+LARP_X_EARLY_WIND = 1
+LARP_X_FEED = 2bf91065944bcff4-130d3d04172e5456@2781ba7ca7d68e34
+LARP_X_FEED_LEAN = 1
+LARP_X_LEND_SOFT = 1
+LARP_X_LENT_LEFT = 1
+LARP_X_LOOK_ONCE = 1
+LARP_X_OWN_COUNTS = 1
+LARP_X_NEW_SOON = 1
+LARP_X_TICK_FIRST = 1
+LARP_X_WAKES_NEW = 1
+LARP_X_BALANCE = 1
+LARP_X_HAND_BESIDE = 1
+LARP_X_ENDS_BESIDE = 1
+LARP_X_DRIVER_ROOM = 6
+LARP_PC_RENDER_SHORT_FRAMES = 0
+LARP_PC_RENDER_SHORT_KEPT = 8
+
+# Loading
+LARP_INFLATE_CACHE_MB = 8192
+LARP_X_READERS = 12
+LARP_X_READS_ASKED = 15
+LARP_X_PAST_CACHE = 1
+LARP_X_FILES_FIRST = 1
+LARP_X_STREAM_SPREAD = 0
+LARP_X_LATE_PIPELINE_MS = 8
+
+# Repairs of the game's own faults
+LARP_X_EVENT_POOL = 1
+LARP_X_NO_MODEL = 1
+LARP_X_NO_FILE_TYPE = 1
+LARP_X_SLOW_FRAMES = 1
+LARP_X_RESET_PASS = 1
+LARP_X_BROKEN_HALVES = 1
+
+# What the log tells
+LARP_FRAME_TIMES = {home}\logs\frame-times.txt
+LARP_X_CARD_SAMPLE = 389
+LARP_X_LONG_TOLD = 16
+LARP_X_FRAME_PHASES = 1
+LARP_X_GAP = 1
+LARP_X_GAP_MAIN = 1
+LARP_X_GAP_FIRSTS = 1
+LARP_X_GAP_PHASES = 1
+LARP_X_GAP_STEPS = 1
+LARP_X_TICK_WAIT = 1
+LARP_X_RECPROF = 1
+LARP_X_SELF_EDITIONS = places=2+tick=2+first=2
+LARP_X_SELF_BOOK = {home}\logs\self-book.txt
+
+[unless exact-changes-off.txt | textures that wait only for the jobs the game names]
+LARP_X_EXACT_CHANGES = 1
+
+[unless feed-net-off.txt | the small network that moves faces, beside the drawing]
+LARP_X_FEED_NET = 1
+
+[unless lead-off.txt | shared corners for fire and marks on moving things]
+LARP_X_LEAD = 1
+
+[unless raw-live-off.txt | reflections that come back in play when Ray Reconstruction is switched off]
+LARP_X_RAW_LIVE = 1
+
+[unless fg-direct-off.txt | frame generation made and shown by ourselves]
+LARP_X_FG_DIRECT = 1
+LARP_X_FG_INLINE = 1
+LARP_PC_RENDER_OVERLAP_GENERATED = 0
+
+[unless sixth-thread-off.txt | a sixth thread that prepares the frame]
+LARP_X_MORE_RECORDERS = 6
+LARP_X_RECORDERS_READ = 1
+LARP_X_RECORDERS_REST = 5
+LARP_X_ASYNC_STAYS = 1
+LARP_X_SIDE_RR = dc4d
+LARP_X_LIGHT_TAIL = 1
+LARP_X_ORDER_WIDE = 1
+LARP_X_ASYNC_PLACES = 128
+
+[unless story-repairs-off.txt | 72 repairs of the missions' scripts]
+LARP_X_SCRIPT_REPAIRS = 1
+
+[unless no-extras.txt | achievements, story outfits, fairer races, the watch for story bugs]
+LARP_ACHIEVEMENTS = 1
+LARP_ACHIEVEMENT_TOASTS = on
+LARP_ACHIEVEMENT_PROGRESS = 1
+LARP_ACH_TROPHY = 0
+LARP_PAUSE_ENTRIES = 0
+LARP_PAD_HOTKEYS = first_person=create+touchpad, achievements=lb+rb+view, outfits=lb+rb+menu, story_bug=lb+rb+down
+LARP_X_OUTFITS = wear
+LARP_X_OUTFITS_LIST = 1
+LARP_X_OUTFITS_KEEP = 1
+LARP_X_OUTFITS_CATCH = {home}
+LARP_X_RACE_BOOST = 0.3
+LARP_X_STORY_WATCH = {home}\logs\story-bugs.txt

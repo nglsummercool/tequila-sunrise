@@ -1,0 +1,8 @@
+# made on your PC, never to be shared
+/port/
+/source/
+*.pack
+*.dll
+*.exe
+*.pdb
+*.log

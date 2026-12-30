@@ -1,0 +1,6 @@
+# 1-DWORD descriptor-table SRVs for eab96ed5d1684967 (t_reg table_root_slot entry shape)
+shift 6
+0 0 17 raw
+1 0 37 tex2d
+2 0 44 tex2du
+3 0 45 tex2d

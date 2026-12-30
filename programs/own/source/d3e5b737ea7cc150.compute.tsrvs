@@ -1,0 +1,6 @@
+# Tier-3 1-DWORD descriptor-table SRVs for d3e5b737ea7cc150 (shift <ud_dword>, then t_reg table_root_slot entry shape)
+shift 7
+0 1 0 raw
+1 0 22 raw
+2 1 1 buf
+3 0 3 buf

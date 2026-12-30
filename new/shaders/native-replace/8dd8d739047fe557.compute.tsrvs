@@ -1,0 +1,6 @@
+# 1-DWORD descriptor-table SRVs for 8dd8d739047fe557 (t_reg table_root_slot entry shape)
+# The raw view's alignment bias: ud[2].w, bits 30..31
+shift 11
+0 0 36 raw
+1 1 0 buf
+2 1 1 buf

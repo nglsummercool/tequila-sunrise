@@ -1,0 +1,4 @@
+# 1-DWORD descriptor-table SRVs for 4fb416369fc50b6e (t_reg table_root_slot entry shape)
+0 0 2 raw
+1 0 3 tex2d
+2 0 0 buf

@@ -1,0 +1,1 @@
+# number and name of the piece, one a line: `00960f4a Some gloves`. Left empty here, because the names are the game's own texts.

@@ -1,0 +1,7 @@
+# Native root SRVs for 9938c251a313fe28 (shift <ud_dword>, then <t_reg> <table_slot> <entry> <max_bytes>)
+shift 7
+128 0 6 16
+129 0 9 1228
+130 0 11 160
+131 0 8 608
+132 1 2 60
