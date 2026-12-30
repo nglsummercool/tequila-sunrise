@@ -75,6 +75,10 @@ Please read them with care:
 
 Processor: AVX2 is needed. With fewer than 16 threads the game keeps its own five threads that prepare a frame. Memory: 16 GB is the least, 32 GB is better.
 
+## Is it safe?
+
+There are no ready-made programs in here. It is source text that your own PC builds, its scripts never ask for administrator rights, and they change no Windows settings. You do not have to believe that: **[docs/SAFETY.md](docs/SAFETY.md)** says what it does on your PC and how to scan and check it yourself.
+
 ## Set it up
 
 The short way, if you know your way around:

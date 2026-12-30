@@ -471,17 +471,6 @@ diff --git a/crates/larp-shader/src/emit/shader.rs b/crates/larp-shader/src/emit
              let used = self.m.usage();
              for (flag, used) in [
                  (flags::ROVS, used.rovs),
-diff --git a/native/Cargo.lock b/native/Cargo.lock
---- a/native/Cargo.lock
-+++ b/native/Cargo.lock
-@@ -478,6 +478,7 @@
-  "tequila-sound",
-  "tracing",
-  "windows",
-+ "windows-core",
-  "windows-sys",
-  "zlib-rs",
- ]
 diff --git a/native/crates/larp-game/src/lib.rs b/native/crates/larp-game/src/lib.rs
 --- a/native/crates/larp-game/src/lib.rs
 +++ b/native/crates/larp-game/src/lib.rs
@@ -883,29 +872,14 @@ diff --git a/native/crates/tequila-input/src/native_actions.rs b/native/crates/t
 diff --git a/native/crates/tequila-pc/Cargo.toml b/native/crates/tequila-pc/Cargo.toml
 --- a/native/crates/tequila-pc/Cargo.toml
 +++ b/native/crates/tequila-pc/Cargo.toml
-@@ -60,6 +60,7 @@
-     "Devices_Display_Core",
-     "Foundation_Numerics",
-     "Graphics",
-+    "Media_Control",
-     "Win32_Foundation",
-     "Win32_Graphics_Direct3D",
-     "Win32_Graphics_Direct3D12",
-@@ -81,7 +82,14 @@
+@@ -81,6 +81,7 @@
      "Win32_UI_Shell",
      "Win32_UI_Shell_Common",
      "Win32_UI_WindowsAndMessaging",
 +    "Win32_Media_Audio",
-+    "Win32_Media_Audio_Endpoints",
-+    "Win32_System_Com_StructuredStorage",
-+    "Win32_System_Diagnostics_ToolHelp",
-+    "Win32_System_Variant",
-+    "Win32_UI_Shell_PropertiesSystem",
  ] }
-+windows-core.workspace = true
  
  [build-dependencies]
- cc = "1"
 diff --git a/native/crates/tequila-pc/shaders/parts.hlsl b/native/crates/tequila-pc/shaders/parts.hlsl
 --- a/native/crates/tequila-pc/shaders/parts.hlsl
 +++ b/native/crates/tequila-pc/shaders/parts.hlsl
